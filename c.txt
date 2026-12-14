@@ -1,3 +1,1 @@
-cccc
-
-sua file cc cùng lúc ở local
+cccc - sua file c này cùng lúc ở remote, nhưng khác line
